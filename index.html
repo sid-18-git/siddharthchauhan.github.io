@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Siddharth Chauhan — Portfolio</title>
+  <meta name="description" content="Portfolio of Siddharth Chauhan — Business Intelligence & Data Analytics professional." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Siddharth Chauhan — Portfolio" />
+  <meta property="og:description" content="Business Intelligence & Data Analytics professional." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/0?v=4" />
+
+  <!-- Favicon (optional: replace with your own) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🧭</text></svg>">
+
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --card: #121826;
+      --card-2: #0e1320;
+      --text: #e6e6e6;
+      --muted: #b6c2cf;
+      --accent: #6ee7ff;
+      --accent-2: #8b5cf6;
+      --ring: rgba(110, 231, 255, 0.35);
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji"; background: var(--bg); color: var(--text); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header { position: sticky; top: 0; backdrop-filter: saturate(1.2) blur(8px); background: rgba(11,14,20,.7); border-bottom: 1px solid rgba(255,255,255,.06); z-index: 50; }
+    .wrap { max-width: 1050px; margin: 0 auto; padding: 0 20px; }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .brand { font-weight: 800; letter-spacing: .3px; }
+    .nav a { margin-left: 16px; font-weight: 600; color: var(--muted); }
+    .nav a:hover { color: var(--text); }
+
+    .hero { padding: 72px 0 36px; display: grid; grid-template-columns: 1.2fr .8fr; gap: 28px; align-items: center; }
+    .hero h1 { font-size: clamp(28px, 5vw, 48px); line-height: 1.05; margin: 0 0 12px; }
+    .hero p.lead { font-size: clamp(16px, 2vw, 20px); color: var(--muted); margin: 0 0 18px; }
+    .tag { display: inline-flex; align-items: center; gap: 8px; padding: 6px 10px; border-radius: 999px; background: linear-gradient(90deg, rgba(139,92,246,.15), rgba(110,231,255,.15)); border: 1px solid rgba(255,255,255,.08); }
+    .cta { display: inline-flex; gap: 10px; align-items: center; background: linear-gradient(90deg, var(--accent), var(--accent-2)); color: #001018; font-weight: 800; border: none; padding: 12px 18px; border-radius: 14px; box-shadow: var(--shadow); cursor: pointer; }
+    .cta.secondary { background: #161e31; color: var(--text); border: 1px solid rgba(255,255,255,.08); box-shadow: none; }
+    .cta:focus { outline: 3px solid var(--ring); outline-offset: 2px; }
+
+    .card { background: radial-gradient(120% 120% at 0% 0%, rgba(110,231,255,.07), transparent 40%), radial-gradient(120% 120% at 100% 0%, rgba(139,92,246,.07), transparent 40%), var(--card); border: 1px solid rgba(255,255,255,.06); border-radius: 20px; padding: 20px; box-shadow: var(--shadow); }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+
+    section { padding: 28px 0; }
+    h2 { font-size: 22px; margin: 0 0 12px; }
+    h3 { margin: 12px 0 6px; }
+    .muted { color: var(--muted); }
+
+    .timeline { position: relative; padding-left: 20px; }
+    .timeline:before { content: ""; position: absolute; left: 7px; top: 6px; bottom: 6px; width: 2px; background: linear-gradient(var(--accent), var(--accent-2)); opacity: .6; }
+    .timeline .item { position: relative; padding: 12px 0 12px 16px; }
+    .timeline .item:before { content: ""; position: absolute; left: -2px; top: 18px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px rgba(110,231,255,.25); }
+
+    footer { padding: 28px 0 48px; color: var(--muted); text-align: center; }
+
+    /* Responsive */
+    @media (max-width: 860px) {
+      .hero { grid-template-columns: 1fr; }
+      .grid-3 { grid-template-columns: 1fr; }
+      .grid-2 { grid-template-columns: 1fr; }
+      .nav a { margin-left: 10px; }
+    }
+  </style>
+
+  <script>
+    // Smooth scroll for internal links
+    addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('a[href^="#"]').forEach(a => {
+        a.addEventListener('click', e => {
+          const target = document.querySelector(a.getAttribute('href'));
+          if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
+        });
+      });
+    });
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Siddharth Chauhan",
+    "url": "https://<your-username>.github.io/",
+    "jobTitle": "Business Intelligence & Data Analytics Professional",
+    "sameAs": [
+      "https://www.linkedin.com/in/siddharthchauhan1808/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">Siddharth Chauhan</div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="https://www.linkedin.com/in/siddharthchauhan1808/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <span class="tag">Business Intelligence • Data Analytics • Dashboards</span>
+        <h1>Hi, I'm Siddharth—turning data into decisions.</h1>
+        <p class="lead">Experienced in BI strategy, KPI design, and analytics operations. Built dashboards from scratch, led a team of six, and presented insights to senior leadership.</p>
+        <div style="display:flex; gap:12px; flex-wrap: wrap; margin-top: 10px;">
+          <a class="cta" href="#projects">View Projects</a>
+          <a class="cta secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:4px;">Quick Highlights</h3>
+        <ul class="muted">
+          <li>Built KPI dashboards across Sales, Marketing, Inventory & CX (Looker Studio, Tableau, Power BI).</li>
+          <li>Led a 6-person analytics team; improved processes and documentation.</li>
+          <li>Reduced weeks of supply from 15 → 6 via data-driven inventory planning.</li>
+          <li>Ideated assortment tool to optimize sales & stock turns.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="grid-2">
+        <div class="card">
+          <h2>About</h2>
+          <p class="muted">I'm a data & BI professional with hands-on experience in building analytics foundations—requirements gathering, stakeholder alignment, dashboarding, and team leadership. Comfortable with SQL, spreadsheets, and BI tools; love making metrics unambiguous and useful.</p>
+        </div>
+        <div class="card">
+          <h2>Skills</h2>
+          <ul class="muted" style="columns: 2; margin: 0; padding-left: 18px;">
+            <li>SQL</li>
+            <li>Power BI</li>
+            <li>Tableau</li>
+            <li>Looker Studio</li>
+            <li>Google Sheets</li>
+            <li>Python (pandas)</li>
+            <li>Data Modeling</li>
+            <li>KPI Design</li>
+            <li>Inventory Analytics</li>
+            <li>Leadership</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="timeline card">
+        <div class="item">
+          <h3>Business Intelligence & Analytics — Fossil Group</h3>
+          <div class="muted">2+ years • Built dashboards, BRDs, and presented to Sr. Director & regional leadership.</div>
+          <ul class="muted">
+            <li>Set up KPI tracking dashboards from scratch across functions.</li>
+            <li>Prepared business requirement documents; oversaw analytics processes.</li>
+            <li>Led a 6-member team; mentoring and performance development.</li>
+          </ul>
+        </div>
+        <!-- Add more roles as needed -->
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Selected Projects</h2>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Inventory Weeks-of-Supply Optimizer</h3>
+          <p class="muted">Data-driven planning model to bring WOS from 15 to 6 by aligning demand forecasts with replenishment. Resulted in improved stock turns.</p>
+          <a href="#contact">Request a walkthrough →</a>
+        </article>
+        <article class="card">
+          <h3>Assortment Tool</h3>
+          <p class="muted">A scoring framework to curate SKUs by margin, sell-thru, and velocity. Helped buyers prioritize profitable assortment.</p>
+          <a href="#contact">Ask for a demo →</a>
+        </article>
+        <article class="card">
+          <h3>KPI Dashboard Suite</h3>
+          <p class="muted">Looker Studio/Power BI dashboards spanning Sales, Marketing, Inventory & CX, with a clear metric dictionary.</p>
+          <a href="#contact">See screenshots →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="grid-2">
+        <div class="card">
+          <h2>Contact</h2>
+          <p class="muted">Open to opportunities and collaborations. Best ways to reach me:</p>
+          <p>
+            <a href="mailto:siddharth@example.com">siddharth@example.com</a> •
+            <a href="https://www.linkedin.com/in/siddharthchauhan1808/" target="_blank" rel="noopener">LinkedIn</a>
+          </p>
+          <p class="muted" style="font-size: 14px;">(Replace the email with your actual address. You can also hook this form to Formspree or Google Forms.)</p>
+        </div>
+        <form class="card" onsubmit="event.preventDefault(); alert('Thanks! This demo form does not send messages yet.');">
+          <h2>Quick Message</h2>
+          <label>Name<br><input required style="width:100%; padding:10px; border-radius:10px; border:1px solid rgba(255,255,255,.12); background:#0b0e14; color:var(--text);"/></label>
+          <br><br>
+          <label>Email<br><input type="email" required style="width:100%; padding:10px; border-radius:10px; border:1px solid rgba(255,255,255,.12); background:#0b0e14; color:var(--text);"/></label>
+          <br><br>
+          <label>Message<br><textarea required rows="4" style="width:100%; padding:10px; border-radius:10px; border:1px solid rgba(255,255,255,.12); background:#0b0e14; color:var(--text);"></textarea></label>
+          <br><br>
+          <button class="cta" type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="y"></span> Siddharth Chauhan • Built with ❤️ and GitHub Pages
+  </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
